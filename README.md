@@ -1,5 +1,9 @@
 # Retail Sales Analytics
 
+**Live dashboard:** https://retail-sales-analytics-rosy.vercel.app
+
+Click a category, region, RFM segment, or month. Revenue, average order value, and the table follow that slice. Blank regions and duplicate order ids are removed before the KPIs.
+
 End-to-end sales analysis in Python (pandas, seaborn): data cleaning, monthly trend and seasonality analysis,
 category/region performance, and **RFM customer segmentation** (Recency, Frequency, Monetary).
 
